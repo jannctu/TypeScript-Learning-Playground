@@ -1,0 +1,25 @@
+{
+  "name": "ts-playground",
+  "version": "1.0.0",
+  "description": "A hands-on repository for learning TypeScript from the ground up. This project contains daily exercises and examples to help you master TypeScript fundamentals and advanced concepts.",
+  "main": "index.js",
+  "scripts": {
+    "tsc": "tsc --target ES2020 --lib ES2020,DOM",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jannctu/TypeScript-Learning-Playground.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jannctu/TypeScript-Learning-Playground/issues"
+  },
+  "homepage": "https://github.com/jannctu/TypeScript-Learning-Playground#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
